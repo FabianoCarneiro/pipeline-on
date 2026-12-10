@@ -14,7 +14,7 @@ class App extends Component {
 
           <img src={logo} className="App-logo" alt="logo" />
 
-          <h1 className="App-title">Essa é Feature AS12 2026 01a</h1>
+          <h1 className="App-title">Essa é Feature AS12 2026 01</h1>
 
         </header>
       </div>
